@@ -25,6 +25,9 @@ jobs:
         with:
           gradle-version: '8.10.2'
 
+      - name: Colocar o jogo dentro do app
+        run: cp docs/index.html app/src/main/assets/index.html
+
       - name: Chave de assinatura
         if: env.KS_B64 != ''
         run: |

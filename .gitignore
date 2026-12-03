@@ -5,3 +5,4 @@ local.properties
 *.jks
 *.keystore
 .idea/
+app/src/main/assets/index.html
